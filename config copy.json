@@ -1,0 +1,13 @@
+{
+    "WeatherPro": {
+      "ApiKey": "9acc5ac99ab484b08d9c8f9e3b6dcccb",
+      "Username": "your_username",
+      "Password": "your_password",
+      "Endpoint_URL":"https://api.openweathermap.org/data/2.5/weather"
+    },
+    "Github": {
+      "Token": "ghp_yourgithubtokenhere",
+      "Username": "altus111",
+      "Password": "your_password"
+    }
+  }

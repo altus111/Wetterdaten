@@ -1,0 +1,32 @@
+.
+|-- config.json
+|-- .gitignore
+|-- LICENSE
+|-- PROJECT_STRUCTURE.txt
+|-- README.md
+|-- requirements.txt
+|-- src
+|   `-- Wetterdaten
+|       |-- Beispielklasse2
+|       |   |-- beispiel2.py
+|       |   `-- __init__.py
+|       |-- __init__.py
+|       |-- main.py
+|       |-- user_input
+|       |   |-- __init__.py
+|       |   `-- input_handler.py
+|       `-- utils
+|           |-- __init__.py
+|           `-- utils.py
+|-- tests
+|   |-- __init__.py
+|   |-- test_enums.py
+|   |-- test_input_handler.py
+|   |-- test_main.py
+|   `-- wetter.log
+|-- upload_to_github.sh
+`-- .vscode
+    |-- launch.json
+    `-- settings.json
+
+8 directories, 22 files
